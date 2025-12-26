@@ -17,6 +17,7 @@
   "include": [
     "index.ts",
     "Graph.ts",
+    "GraphView.ts",
     "Layout.ts",
     "ForceLayout.ts",
     "CanvasRenderer.ts",

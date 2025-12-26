@@ -57,4 +57,18 @@ export class Graph {
     const neighbors = this.edges.get(nodeId);
     return neighbors ? Array.from(neighbors) : [];
   }
+
+  getAllNodes(): string[] {
+    return Array.from(this.nodes.keys());
+  }
+
+  getAllEdges(): { source: string; target: string }[] {
+    const edges: { source: string; target: string }[] = [];
+    for (const [source, targets] of this.edges) {
+      for (const target of targets) {
+        edges.push({ source, target });
+      }
+    }
+    return edges;
+  }
 }
